@@ -3,13 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Eg-Order</title>
+    <title>Products</title>
 </head>
 <body>
     <header>
         <img src="images/logo.svg" alt="logo" width="50px">
-        <h1>Eg-Order</h1>
-        
+        <h1>Products</h1>
         <nav>
             <ul>
                 <li>
@@ -50,11 +49,13 @@
                 </li>
             </ul>
         </nav>
-        <label for="">Search</label>
-        <input type="search" placeholder="Search...">
-        <button>
-            <img src="images/search.svg" alt="" width="20px">
-        </button>
+        <form action="">
+            <label for="">Search</label>
+            <input type="search" placeholder="Search...">
+            <button>
+                <img src="images/search.svg" alt="" width="20px">
+            </button>
+        </form>
         <a href="sign-in.html">
             <img src="images/sign-in.svg" alt="" width="30px">
         </a>
@@ -64,7 +65,7 @@
     </header>
     
     <aside>
-        <section>
+        <form>
             <h2>Filters Brands</h2>
             <input type="checkbox" id="purism">
             <label for="purism">Purism</label>
@@ -80,9 +81,9 @@
 
             <input type="checkbox" id="oneplus">
             <label for="oneplus">OnePlus</label>
-        </section>
+        </form>
 
-        <section>
+        <form>
             <h2>Categories</h2>
             <input type="checkbox" id="fashion">
             <label for="fashion">fashion</label>
@@ -98,35 +99,47 @@
 
             <input type="checkbox" id="toys">
             <label for="toys">Toys</label>
-        </section>
+        </form>
     </aside>
 
     <main>
         <section>
-            <a href="#">
-                <figure>
-                    <img src="images/pinebook.webp" alt="" width="400px">
-                    <figcaption>PineBook Pro</figcaption>
-                </figure>
-            </a>
-            <a href="#">
-                <figure>
-                    <img src="images/slimbook.jpg" alt="" width="400px">
-                    <figcaption>SlimBook</figcaption>
-                </figure>
-            </a>
-            <a href="#">
-                <figure>
-                    <img src="images/tuxedo.jpg" alt="" width="400px">
-                    <figcaption>Tuxedo</figcaption>
-                </figure>
-            </a>
-            <a href="#">
-                <figure>
-                    <img src="images/pinebook.webp" alt="" width="400px">
-                    <figcaption>PineBook Pro</figcaption>
-                </figure>
-            </a>
+            <article>
+                <a href="product-details.html">
+                    <figure>
+                        <img src="images/pinebook.webp" alt="" width="400px">
+                        <figcaption>PineBook Pro</figcaption>
+                        <span>399.00$</span>
+                    </figure>
+                </a>
+            </article>
+            <article>
+                <a href="product-details.html">
+                    <figure>
+                        <img src="images/slimbook.jpg" alt="" width="400px">
+                        <figcaption>SlimBook</figcaption>
+                        <span>1099.00$</span>
+                    </figure>
+                </a>
+            </article>
+            <article>
+                <a href="product-details.html">
+                    <figure>
+                        <img src="images/tuxedo.jpg" alt="" width="400px">
+                        <figcaption>Tuxedo</figcaption>
+                        <span>1199.00</span>
+                    </figure>
+                </a>
+            </article>
+            <article>
+                <a href="product-details.html">
+                    <figure>
+                        <img src="images/pinebook.webp" alt="" width="400px">
+                        <figcaption>PineBook Pro</figcaption>
+                        <span>799.00$</span>
+                    </figure>
+                </a>
+            </article>
         </section>
     </main>
 
